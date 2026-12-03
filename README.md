@@ -24,9 +24,15 @@ PekoExif is a Python-based image metadata extraction tool that allows users to e
 # Linux: 🐧
 
 Clone the repository:
-
-$ git clone [https://github.com/p3k0h4ck3r/pekoexif.git](https://github.com/p3k0h4ck3r/pekoexif.git) $ cd pekoexif $ chmod +x pekoexif.py $ python3 -m venv venv $ source venv/bin/activate $ python pekoexif.py
-
+```
+$ git clone https://github.com/p3k0h4ck3r/pekoexif.git
+$ cd pekoexif
+$ chmod +x pekoexif.py
+$ chmod +x pekoexif_gui.py
+$ python3 -m venv venv
+$ source venv/bin/activate
+$ python pekoexif.py
+```
 ---
 
 ## Install dependencies:
