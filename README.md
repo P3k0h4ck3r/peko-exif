@@ -1,39 +1,90 @@
-# peko-exif
-PekoExif is a Python-based CLI tool to extract and analyze image metadata (EXIF). It reveals hidden details like camera info, timestamps, and GPS coordinates (with Google Maps link). Lightweight, stylish, and beginner-friendly — perfect for forensics, cybersecurity, or privacy checks.
-# 🖼️ PekoExif  
+# 🔍 PekoExif – Image Metadata Extractor
 
-**PekoExif** is a Python-based CLI tool to extract and analyze image metadata (EXIF).  
-It reveals hidden details such as camera info, timestamps, and GPS coordinates (with Google Maps link).  
-Lightweight, stylish, and beginner-friendly — perfect for forensics, cybersecurity, or privacy checks.  
-
----
+PekoExif is a Python-based image metadata extraction tool that allows users to extract and inspect EXIF metadata from images. It supports both Command Line Interface (CLI) and Graphical User Interface (GUI).
 
 ## ✨ Features
-- 📸 Extract EXIF metadata from images (camera, ISO, shutter, etc.)  
-- 🌍 Get GPS coordinates (if available) + direct Google Maps link  
-- 🎨 Stylish CLI banner with colors  
-- 🐍 Lightweight & easy to use  
 
----
+- CLI-based metadata extraction
+- GUI-based metadata extraction
+- EXIF metadata viewer
+- Easy-to-use interface
+- Error handling for missing files
+- Cross-platform Python application
 
-## 🔧 Installation
+## 🛠️ Technologies Used
+
+- Python 3
+- ExifRead
+- Tkinter
+- PyFiglet
+- Colorama
+
+## 🚀 Installation & Usage
+
 # Linux: 🐧
+
 Clone the repository:
-```bash
-$ git clone https://github.com/p3k0h4ck3r/pekoexif.git
-$ cd pekoexif
-$ chmod +x pekoexif.py
-$ python3 -m venv venv
-$ source venv/bin/activate
-$ python pekoexif.py
-```
+
+$ git clone [https://github.com/p3k0h4ck3r/pekoexif.git](https://github.com/p3k0h4ck3r/pekoexif.git) $ cd pekoexif $ chmod +x pekoexif.py $ python3 -m venv venv $ source venv/bin/activate $ python pekoexif.py
 
 ---
 
 ## Install dependencies:
-```
+```bash
 pip3 install -r requirements.txt
 ```
 
+### CLI Version
 
+Run the CLI version:
 
+```bash
+python3 pekoexif.py /path/to/image.jpg
+```
+
+### GUI Version
+
+Run the GUI version:
+
+```bash
+python3 pekoexif_gui.py
+```
+
+**GUI Instructions:**
+1. Open PekoExif GUI.
+2. Click on Browse Image.
+3. Select an image.
+4. Extract and view available metadata.
+
+**Note:** Kali Linux users may need Tkinter:
+
+```bash
+sudo apt install python3-tk
+```
+
+## 📂 Project Structure
+
+```text
+pekoexif/
+├── pekoexif.py
+├── pekoexif_gui.py
+├── requirements.txt
+└── README.md
+```
+
+## ⚠️ Disclaimer
+
+This tool is intended for educational purposes and legitimate image metadata inspection. Only analyze images you own or have permission to inspect.
+
+## 👨‍💻 Developer
+
+**Peko Sarshu**
+
+- GitHub: https://github.com/p3k0h4ck3r
+- Instagram: https://instagram.com/pekopekoboy5
+
+---
+
+⭐ If you find PekoExif useful, don't forget to star the repository!
+
+**PekoExif – Explore the metadata behind your images.**
